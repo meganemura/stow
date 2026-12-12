@@ -213,3 +213,7 @@ See [the release guide](docs/releasing.md) for the npm trusted publisher setting
 The host discovers each `<name>/SKILL.md` there as a project-local skill and supplies its command completion.
 Agents should read skills under `stow path` for this repository.
 The host should refresh discovery when the checkout or overlay changes.
+
+---
+
+[Japanese](README.ja.md)
